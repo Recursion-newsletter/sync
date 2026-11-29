@@ -1,0 +1,9 @@
+{
+  "name": "github-gitlab-federation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node src/server.js", "check": "node --check src/server.js && node --check src/federation.js && node --check src/providers.js && node --check src/db.js && node --check src/git-transport.js" },
+  "dependencies": { "mysql2": "3.24.6" }
+}
