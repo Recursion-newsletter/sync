@@ -1,3 +1,7 @@
+Note: this was made with AI, with my assistance in design and product desisions. I made this because I needed the features it provides. I do not pretend it is tested beyond my daily uses, not do I pretend any regular maintenance.
+
+---
+
 # GitHub ↔ GitLab federation
 
 Node.js service for mirroring one GitHub repository and one GitLab project. Either platform can be the team's working interface: branches, issues, comments, PRs/MRs, and review approvals flow through signed webhooks. GitHub Actions is the only CI system. GitHub is the merge authority; `/merge` always checks and merges the mapped GitHub PR, including when requested from a GitLab comment.
