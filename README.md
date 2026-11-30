@@ -1,4 +1,4 @@
-Note: this was made with AI, with my assistance in design and product desisions. I made this because I needed the features it provides. I do not pretend it is tested beyond my daily uses, not do I pretend any regular maintenance.
+Note: this was made with AI, with my assistance in design and product desisions. I made this because I needed the features it provides. I do not pretend it is tested beyond my daily uses, not do I pretend any regular maintenance, however I intend to try to respond to any Issues or PRs.
 
 ---
 
